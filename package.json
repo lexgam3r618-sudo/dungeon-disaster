@@ -1,0 +1,15 @@
+{
+  "name": "dungeon-disaster",
+  "version": "1.0.0",
+  "description": "Multiplayer D&D table with private rooms, themes and dice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
